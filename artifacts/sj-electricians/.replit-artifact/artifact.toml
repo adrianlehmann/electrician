@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "San Jose Electricians"
+description = "A premium, high-converting local electrician website for San Jose Electricians. A single-page marketing site designed to generate phone calls and service requests from homeowners needing electrical repairs, EV charger installation, panel upgrades, and other residential electrical work."
+version = "1.0.0"
+id = "artifacts/sj-electricians"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22582
+
+[services.development]
+run = "pnpm --filter @workspace/sj-electricians run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/sj-electricians", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/sj-electricians/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22582"
+BASE_PATH = "/"

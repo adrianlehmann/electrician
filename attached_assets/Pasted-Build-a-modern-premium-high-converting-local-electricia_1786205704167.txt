@@ -1,0 +1,751 @@
+Build a modern, premium, high-converting local electrician website for San Jose Electricians, an electrical service company based in San Jose, California.
+
+The website should be designed primarily to generate phone calls and service requests from homeowners who need electrical repairs, upgrades, installations, EV charger installation, lighting, electrical panels, and other residential electrical work.
+
+The design should communicate:
+
+Safety
+Professionalism
+Reliability
+Technical expertise
+Clean workmanship
+Fast response
+Clear communication
+Peace of mind
+
+Do not make the website look like a generic electrician template. It should feel like a professional, established local electrical contractor.
+
+Business Information
+
+Business Name:
+
+San Jose Electricians
+
+Business Category:
+
+Electrician / Electrical Contractor
+
+Location:
+
+1146 N Capitol Ave #285
+San Jose, CA 95132
+United States
+
+Phone:
+
++1 650-727-9600
+
+Hours:
+
+Open 24 hours, 7 days a week
+
+Experience:
+
+10+ years in business
+
+Primary Website Goal
+
+The primary conversion goal is:
+
+Get the customer to call.
+
+Use the phone number prominently throughout the website.
+
+Primary CTA:
+
+Call Now
+
+Secondary CTA:
+
+Request Electrical Service
+
+Additional CTA:
+
+Get a Quote
+
+On mobile, include a sticky bottom call button.
+
+The phone number should use a tel: link so it is immediately callable from mobile devices.
+
+Overall Design
+
+Create a polished, trustworthy electrical contractor aesthetic.
+
+Color palette
+
+Use:
+
+Deep navy / dark blue as the primary color
+White backgrounds
+Light gray sections
+Bright yellow or warm amber as the accent/CTA color
+Dark charcoal for text
+
+The accent color should be used strategically for:
+
+Call buttons
+Quote buttons
+Important icons
+Highlights
+Hover states
+
+Avoid making the site look overly flashy.
+
+The visual style should communicate:
+
+"These are professional electricians who know what they're doing."
+
+Use:
+
+Large professional photography
+Electrical panels
+Electricians working on residential electrical systems
+EV chargers
+Modern lighting
+Ceiling fans
+Electrical tools
+Clean residential interiors
+
+Avoid generic cheesy stock photos where possible.
+
+Navigation
+
+Create a sticky navigation bar.
+
+Logo / business name on the left:
+
+San Jose Electricians
+
+Navigation:
+
+Home
+Services
+EV Chargers
+Electrical Panels
+About
+Reviews
+FAQ
+Contact
+
+Right side:
+
+📞 (650) 727-9600
+
+CTA button:
+
+Get a Quote
+
+On mobile, use a hamburger menu.
+
+Hero Section
+
+Create a large, visually impressive hero section.
+
+Use a professional image of an electrician working on a residential electrical panel or performing electrical work inside a modern home.
+
+Small eyebrow text:
+
+SAN JOSE'S TRUSTED ELECTRICAL PROFESSIONALS
+
+Main headline:
+
+Professional Electrical Services in San Jose
+
+Alternative headline:
+
+Safe, Reliable Electrical Work Done Right
+
+Subheadline:
+
+From electrical repairs and panel upgrades to EV charger installations and modern lighting, San Jose Electricians provides professional electrical services with a focus on safety, quality, and dependable workmanship.
+
+Primary CTA:
+
+Call Now — (650) 727-9600
+
+Secondary CTA:
+
+Request a Quote
+
+Trust indicators beneath the buttons:
+
+10+ Years in Business
+Available 24/7
+Professional Service
+Quality Workmanship
+Emergency / Availability Banner
+
+Immediately below the hero, create a strong horizontal banner:
+
+Electrical Problem? We're Available 24/7.
+
+Whether you're dealing with an electrical issue, need a repair, or are planning an upgrade, our team is available around the clock.
+
+Call (650) 727-9600
+
+Make this section highly visible without making it look like an emergency-only electrician.
+
+Services Section
+
+Headline:
+
+Complete Electrical Services for Your Home
+
+Subheadline:
+
+From small repairs to major electrical upgrades, our experienced team can help keep your home safe, functional, and up to date.
+
+Create attractive service cards with icons and short descriptions.
+
+Electrical Panel Repair
+
+Diagnose and repair electrical panel problems, including breaker and wiring issues.
+
+Electrical Panel Replacement & Upgrades
+
+Upgrade outdated electrical panels to improve safety, reliability, and capacity for modern electrical demands.
+
+EV Charger Installation
+
+Professional home EV charger installation with wiring and electrical service designed around your vehicle and existing electrical system.
+
+Mention that the team can help customers understand their options before installation.
+
+Electrical Repairs
+
+Professional troubleshooting and repair for electrical problems throughout the home.
+
+Lighting Installation
+
+Install pendant lights, recessed lighting, ceiling lights, outdoor lighting, and other fixtures.
+
+Ceiling Fan Installation
+
+Install ceiling fans, including locations where new wiring or electrical connections are required.
+
+Outlet & Switch Installation
+
+Install new electrical outlets and switches or replace outdated components.
+
+Outlet & Switch Relocation
+
+Move existing electrical outlets and switches to better locations during remodeling or home improvements.
+
+Ground Wire Installation
+
+Install and repair grounding systems to improve electrical safety.
+
+Electrical Power Restoration
+
+Diagnose electrical issues and restore power where possible.
+
+Electrical Fixture Installation & Repair
+
+Professional installation, replacement, and repair of electrical fixtures.
+
+Security System Installation
+
+Electrical installation support for residential security systems and related equipment.
+
+Featured Service: EV Charger Installation
+
+Create a visually distinct section because EV charger installation is one of the strongest services mentioned in the reviews.
+
+Use a split layout:
+
+Image on one side.
+
+Content on the other.
+
+Headline:
+
+Power Your EV at Home
+
+Subheadline:
+
+Make charging more convenient with a professionally installed home EV charger.
+
+Copy:
+
+Our team can evaluate your existing electrical panel, discuss your charging needs, and install the appropriate electrical connection for your EV charger.
+
+Highlight:
+
+Professional installation
+Proper electrical connections
+Panel capacity evaluation
+Clean installation
+Clear explanation of your options
+
+CTA:
+
+Get an EV Charger Quote
+
+Include a small disclaimer:
+
+Electrical installation requirements vary by home and charger. A professional evaluation is recommended before installation.
+
+Electrical Panel Section
+
+Create another high-value section.
+
+Headline:
+
+Upgrade Your Electrical Panel With Confidence
+
+Copy:
+
+Older or overloaded electrical panels can limit what your home can safely handle. Our electricians can inspect your existing panel, identify potential issues, and recommend appropriate repair or upgrade options.
+
+Highlight:
+
+Panel Repairs
+
+Address breaker, wiring, and other panel-related problems.
+
+Panel Replacement
+
+Replace outdated or problematic electrical panels.
+
+Electrical Upgrades
+
+Improve your home's electrical capacity for modern appliances, EV chargers, lighting, and other electrical demands.
+
+CTA:
+
+Schedule an Electrical Inspection
+
+Why Choose Us
+
+Headline:
+
+Electrical Work You Can Feel Confident About
+
+Use six icon cards.
+
+10+ Years of Experience
+
+Years of experience handling residential electrical projects.
+
+Professional & Reliable
+
+Customers consistently mention punctuality, professionalism, and dependable service.
+
+Clear Communication
+
+We explain electrical issues and options in straightforward language.
+
+Clean Workmanship
+
+Careful work inside your home with attention to keeping the work area clean.
+
+Fair & Transparent Pricing
+
+Provide clear estimates and help customers understand the work being recommended.
+
+Safety First
+
+Electrical work should be done correctly. Our focus is on safe, reliable electrical installations and repairs.
+
+How It Works
+
+Create a simple 4-step process.
+
+1. Contact Us
+
+Call or submit the online service request form.
+
+↓
+
+2. Discuss Your Electrical Needs
+
+Tell us what's happening or what you'd like installed or upgraded.
+
+↓
+
+3. Get Your Options
+
+We'll explain the recommended solution and answer your questions.
+
+↓
+
+4. Get the Work Done
+
+Our team completes the electrical work professionally and efficiently.
+
+CTA:
+
+Schedule Electrical Service
+
+Customer Reviews
+
+Create a prominent reviews section.
+
+Headline:
+
+Trusted by San Jose Homeowners
+
+Subheadline:
+
+See why customers continue to recommend San Jose Electricians.
+
+Use testimonial cards with 5-star ratings.
+
+Use the supplied customer reviews as source material. Do not fabricate customer names or additional claims.
+
+Feature reviews emphasizing:
+
+Panel Upgrade
+
+Highlight the review describing the main panel installation, professional crew, efficient work, care inside the home, and successful power restoration.
+
+EV Charger Installation
+
+Highlight the review describing the EV charger installation, clear explanation of options, fair quote, clean installation, and additional outlet installation.
+
+Breaker Repair
+
+Highlight the review describing the loose breaker, quick appointment, diagnosis, repair, and safety check.
+
+Ceiling Fan Installation
+
+Highlight the review describing ceiling fan installation where new wiring and fixtures were required.
+
+Electrical Panel + Surge Protection
+
+Highlight the review mentioning the electrical panel upgrade and whole-house surge protector installation.
+
+Lighting Installation
+
+Highlight the review describing new ceiling lights and the electrician's professionalism and knowledge.
+
+Electrical Troubleshooting
+
+Highlight the review describing the electric heat problem, faulty wire, quick diagnosis, and repair.
+
+Holiday Lighting
+
+Highlight the review describing professional holiday light installation and safe, tidy electrical work.
+
+Review Highlight
+
+Create a large quote section with the strongest emotional takeaway from the reviews.
+
+Headline:
+
+Electrical Problems Can Be Stressful. Your Electrician Shouldn't Be.
+
+Use paraphrased customer sentiment:
+
+Customers consistently describe their experience as professional, efficient, communicative, and reassuring—from complicated panel upgrades to smaller electrical repairs.
+
+Then:
+
+Call San Jose Electricians
+
+About Section
+
+Headline:
+
+Experienced Electrical Professionals Serving San Jose
+
+Copy:
+
+With more than 10 years in business, San Jose Electricians provides professional electrical services for homeowners throughout San Jose and surrounding areas.
+
+From troubleshooting an unexpected electrical problem to upgrading an older electrical panel or installing an EV charger, our goal is to make the process straightforward and professional.
+
+Customers consistently highlight our team's communication, punctuality, workmanship, and ability to explain electrical issues clearly.
+
+CTA:
+
+Talk to an Electrician
+
+Service Area
+
+Create a local SEO section.
+
+Headline:
+
+Serving San Jose & Nearby Areas
+
+Mention:
+
+San Jose
+North San Jose
+Central San Jose
+South San Jose
+East San Jose
+West San Jose
+Santa Clara
+Milpitas
+Campbell
+Cupertino
+Sunnyvale
+Nearby Santa Clara County communities
+
+Do not claim service in an area if it cannot reasonably be supported. Phrase the section as:
+
+"Serving San Jose and surrounding communities. Contact us to confirm availability in your area."
+
+Include an interactive Google Map centered on San Jose.
+
+Quote / Contact Form
+
+Create a high-converting contact section.
+
+Headline:
+
+Need an Electrician?
+
+Subheadline:
+
+Tell us what you need help with and we'll get back to you.
+
+Form fields:
+
+Name — required
+
+Phone — required
+
+Email — optional
+
+Service Needed — required dropdown
+
+Options:
+
+Electrical Repair
+Electrical Panel Repair
+Electrical Panel Replacement
+EV Charger Installation
+Outlet / Switch Installation
+Lighting Installation
+Ceiling Fan Installation
+Electrical Troubleshooting
+Security System Installation
+Other
+
+Message — optional
+
+Submit button:
+
+Request Electrical Service
+
+Under the form:
+
+Prefer to talk? Call us 24/7 at (650) 727-9600
+
+The form should be connected to the existing website webhook system.
+
+Do not expose webhook URLs or API credentials in frontend code.
+
+FAQ Section
+
+Create an SEO-friendly FAQ accordion.
+
+What electrical services do you provide?
+
+We provide residential electrical repairs, panel repairs and upgrades, EV charger installation, lighting installation, ceiling fan installation, outlet and switch installation, troubleshooting, grounding work, and other electrical services.
+
+Are you available 24 hours?
+
+Yes. The business is listed as open 24 hours.
+
+Do you install EV chargers?
+
+Yes. EV charger installation is one of the company's featured services.
+
+Can you upgrade an old electrical panel?
+
+Yes. The team provides electrical panel repair, replacement, and upgrading services.
+
+Can you install ceiling fans where there is no existing wiring?
+
+Yes. The company provides fan installation, including installations requiring new electrical wiring.
+
+Can you install new outlets?
+
+Yes. New electrical socket and switch installation and relocation are offered.
+
+Do you provide electrical troubleshooting?
+
+Yes. The team handles general electrical repairs and troubleshooting.
+
+How do I get an estimate?
+
+Call (650) 727-9600 or submit the online service request form.
+
+Safety CTA Section
+
+Create a dark, high-contrast CTA near the bottom.
+
+Headline:
+
+Don't Ignore an Electrical Problem
+
+Copy:
+
+Electrical problems can become bigger problems when they're left unresolved. If something doesn't seem right, have a professional evaluate it.
+
+Button:
+
+Call an Electrician — (650) 727-9600
+
+Do not use fear-based claims or imply that every electrical issue is an emergency.
+
+Footer
+
+Include:
+
+San Jose Electricians
+
+1146 N Capitol Ave #285
+San Jose, CA 95132
+
+Phone:
+
+(650) 727-9600
+
+Hours:
+
+Open 24 hours
+
+Footer navigation:
+
+Home
+Services
+EV Charger Installation
+Electrical Panels
+About
+Reviews
+FAQ
+Contact
+Privacy Policy
+Terms of Service
+
+Include copyright:
+
+© 2026 San Jose Electricians. All rights reserved.
+
+SEO Requirements
+
+Optimize the site for local search without keyword stuffing.
+
+Primary keywords:
+
+electrician San Jose CA
+electricians San Jose
+San Jose electrician
+electrical contractor San Jose
+electrical repair San Jose
+emergency electrician San Jose
+EV charger installation San Jose
+electrical panel upgrade San Jose
+electrical panel replacement San Jose
+ceiling fan installation San Jose
+lighting installation San Jose
+electrical outlet installation San Jose
+
+Create a compelling meta title:
+
+San Jose Electricians | 24/7 Electrical Services
+
+Meta description:
+
+Professional electricians serving San Jose, CA. Electrical repairs, panel upgrades, EV charger installation, lighting, outlets, ceiling fans and more. Call (650) 727-9600.
+
+Implement:
+
+LocalBusiness structured data
+Electrician / appropriate local business schema where applicable
+Service schema where appropriate
+FAQ schema
+Proper canonical URL
+Open Graph metadata
+Twitter/X card metadata
+XML sitemap
+robots.txt
+Semantic HTML
+Proper H1/H2/H3 hierarchy
+Descriptive image alt text
+
+Do not claim licenses, certifications, insurance, guarantees, warranties, or specific service areas unless those facts have been provided or verified.
+
+Conversion Optimization
+
+Throughout the site, strategically place:
+
+Call Now
+
+Get a Quote
+
+Request Electrical Service
+
+Use different CTA wording based on context.
+
+For example:
+
+Hero → Call Now
+EV section → Get an EV Charger Quote
+Panel section → Schedule an Electrical Inspection
+Contact section → Request Electrical Service
+Footer → Call (650) 727-9600
+
+On mobile:
+
+Add a fixed bottom bar:
+
+📞 Call San Jose Electricians
+
+Clicking it should immediately open the phone dialer.
+
+Technical Requirements
+
+Build with:
+
+React
+TypeScript
+Tailwind CSS
+Component-based architecture
+
+Ensure:
+
+Fully responsive design
+Excellent mobile experience
+Fast page loading
+Optimized images
+Lazy-loaded below-the-fold images
+Accessible buttons and forms
+Keyboard-accessible navigation
+Proper focus states
+Semantic HTML
+No unnecessary dependencies
+No exposed API keys
+No exposed webhook URLs
+Clean reusable components
+
+The site should be deployable to Cloudflare Pages.
+
+Visual Details
+
+Use subtle animations such as:
+
+Fade-in sections
+Gentle card hover effects
+Button hover transitions
+Slight image zoom on hover
+Smooth scrolling
+
+Do not overdo animations.
+
+The site should feel:
+
+Professional → Safe → Experienced → Local → Responsive
+
+rather than:
+
+Cheap → Generic → Overly flashy
+
+Use high-quality electrical imagery throughout the site and maintain a consistent visual language.
+
+The finished website should look like a real established San Jose electrical contractor's website, not an AI-generated template. It should be polished enough that a homeowner who lands on it from Google immediately feels comfortable calling the company.
