@@ -14,13 +14,6 @@ import {
 } from '@/components/ui/form';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from '@/components/ui/select';
 import { useToast } from '@/hooks/use-toast';
 
 const servicesOptions = [
@@ -227,23 +220,20 @@ export function ContactForm() {
                       <FormLabel className="text-sm font-bold text-foreground">
                         Service Needed <span className="text-destructive">*</span>
                       </FormLabel>
-                      <Select onValueChange={field.onChange} value={field.value}>
-                        <FormControl>
-                          <SelectTrigger
-                            className="h-12"
-                            data-testid="select-service"
-                          >
-                            <SelectValue placeholder="Select a service..." />
-                          </SelectTrigger>
-                        </FormControl>
-                        <SelectContent>
+                      <FormControl>
+                        <select
+                          {...field}
+                          className="flex h-12 w-full rounded-md border border-input bg-transparent px-3 py-1 text-base shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring appearance-none"
+                          data-testid="select-service"
+                        >
+                          <option value="">Select a service...</option>
                           {servicesOptions.map((opt) => (
-                            <SelectItem key={opt} value={opt}>
+                            <option key={opt} value={opt}>
                               {opt}
-                            </SelectItem>
+                            </option>
                           ))}
-                        </SelectContent>
-                      </Select>
+                        </select>
+                      </FormControl>
                       <FormMessage />
                     </FormItem>
                   )}
